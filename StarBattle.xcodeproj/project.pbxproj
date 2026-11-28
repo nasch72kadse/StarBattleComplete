@@ -1,0 +1,542 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		38EB2C4E866D77EB25056BDF /* GameUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B066DE50CC80D4C9A6E71891 /* GameUITests.swift */; };
+		3DC18C554D5ED805EA3274DB /* PuzzleLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B67A8448D01D9F0130092F5 /* PuzzleLibrary.swift */; };
+		400A0D9F94F7E84FBF87BF68 /* GameSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4F7F3C659552374DC43F6AB /* GameSession.swift */; };
+		4212CCCB46D702EC12379A29 /* Puzzle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D681DC8C4AA2842B8CC01773 /* Puzzle.swift */; };
+		4C0C30DAFC2E5100BFFE714B /* BoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1692FA7CF672670B850EEE31 /* BoardView.swift */; };
+		5790182D04BC8922E3735BCA /* PuzzleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B201E85FB6FDBB1D1FC1CDCC /* PuzzleTests.swift */; };
+		B1BD573C21F602A9D756853E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D94D4E854924589AF797D782 /* PrivacyInfo.xcprivacy */; };
+		DD746F50A9170CD6A01434E1 /* Hint.swift in Sources */ = {isa = PBXBuildFile; fileRef = E64771EF9B22B619AB42196C /* Hint.swift */; };
+		DFC3D51CFDA763E2A862B9FC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 35D9ED43841E4EBB98156D42 /* Assets.xcassets */; };
+		F35A6658727C6355EC949B68 /* StarBattleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54124FD1DD2F3F8C6FE867AA /* StarBattleApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		63D35EE1904F540BCD127768 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5CC0186AE31AD1DD7E964890 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7BB0943F3BA96D280898AA91;
+			remoteInfo = StarBattle;
+		};
+		7182C7BE098A3BB71ED2F733 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5CC0186AE31AD1DD7E964890 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7BB0943F3BA96D280898AA91;
+			remoteInfo = StarBattle;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0B67A8448D01D9F0130092F5 /* PuzzleLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzleLibrary.swift; sourceTree = "<group>"; };
+		1692FA7CF672670B850EEE31 /* BoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardView.swift; sourceTree = "<group>"; };
+		35D9ED43841E4EBB98156D42 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		54124FD1DD2F3F8C6FE867AA /* StarBattleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarBattleApp.swift; sourceTree = "<group>"; };
+		6C025A825E25121156CD9FF5 /* StarBattleTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StarBattleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B066DE50CC80D4C9A6E71891 /* GameUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameUITests.swift; sourceTree = "<group>"; };
+		B201E85FB6FDBB1D1FC1CDCC /* PuzzleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzleTests.swift; sourceTree = "<group>"; };
+		D4F7F3C659552374DC43F6AB /* GameSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSession.swift; sourceTree = "<group>"; };
+		D681DC8C4AA2842B8CC01773 /* Puzzle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Puzzle.swift; sourceTree = "<group>"; };
+		D94D4E854924589AF797D782 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		DA3862848ED5DDA1EAD104BF /* StarBattle.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StarBattle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E64771EF9B22B619AB42196C /* Hint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hint.swift; sourceTree = "<group>"; };
+		E78C8E44C239FB9195F8B86F /* StarBattleUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StarBattleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0F0EB4319527DEACCE4B6CEC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DA3862848ED5DDA1EAD104BF /* StarBattle.app */,
+				6C025A825E25121156CD9FF5 /* StarBattleTests.xctest */,
+				E78C8E44C239FB9195F8B86F /* StarBattleUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1F46CFD0C20BDC554A031D71 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				B066DE50CC80D4C9A6E71891 /* GameUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		2D264EF1088A20591334F223 /* StarBattle */ = {
+			isa = PBXGroup;
+			children = (
+				35D9ED43841E4EBB98156D42 /* Assets.xcassets */,
+				1692FA7CF672670B850EEE31 /* BoardView.swift */,
+				D4F7F3C659552374DC43F6AB /* GameSession.swift */,
+				E64771EF9B22B619AB42196C /* Hint.swift */,
+				D94D4E854924589AF797D782 /* PrivacyInfo.xcprivacy */,
+				D681DC8C4AA2842B8CC01773 /* Puzzle.swift */,
+				0B67A8448D01D9F0130092F5 /* PuzzleLibrary.swift */,
+				54124FD1DD2F3F8C6FE867AA /* StarBattleApp.swift */,
+			);
+			path = StarBattle;
+			sourceTree = "<group>";
+		};
+		B2A11AF8E36DAA6CA178B1BE /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				B201E85FB6FDBB1D1FC1CDCC /* PuzzleTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		E4FF55FC52284CE1CF1613CD = {
+			isa = PBXGroup;
+			children = (
+				2D264EF1088A20591334F223 /* StarBattle */,
+				B2A11AF8E36DAA6CA178B1BE /* Tests */,
+				1F46CFD0C20BDC554A031D71 /* UITests */,
+				0F0EB4319527DEACCE4B6CEC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		29591238A2F553E5BFC6D9F5 /* StarBattleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92005F55E7073F4B58C461D9 /* Build configuration list for PBXNativeTarget "StarBattleTests" */;
+			buildPhases = (
+				8F673424E6A051C4B555D7BB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3D2C1FCEBB52985C95C870C1 /* PBXTargetDependency */,
+			);
+			name = StarBattleTests;
+			packageProductDependencies = (
+			);
+			productName = StarBattleTests;
+			productReference = 6C025A825E25121156CD9FF5 /* StarBattleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		438DCD248AD6BF9BA18E4A99 /* StarBattleUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF0058F8D792A076E827BBA7 /* Build configuration list for PBXNativeTarget "StarBattleUITests" */;
+			buildPhases = (
+				C55C9E8793060DE8464FA5DC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				70ECA7CD2CBE29F114C294A2 /* PBXTargetDependency */,
+			);
+			name = StarBattleUITests;
+			packageProductDependencies = (
+			);
+			productName = StarBattleUITests;
+			productReference = E78C8E44C239FB9195F8B86F /* StarBattleUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		7BB0943F3BA96D280898AA91 /* StarBattle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2966C957F7573F2C59B80A8B /* Build configuration list for PBXNativeTarget "StarBattle" */;
+			buildPhases = (
+				DEB42216C15DD272A7ED8C5D /* Sources */,
+				40C9EB3331019C6DED402C12 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StarBattle;
+			packageProductDependencies = (
+			);
+			productName = StarBattle;
+			productReference = DA3862848ED5DDA1EAD104BF /* StarBattle.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5CC0186AE31AD1DD7E964890 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					438DCD248AD6BF9BA18E4A99 = {
+						TestTargetID = 7BB0943F3BA96D280898AA91;
+					};
+					7BB0943F3BA96D280898AA91 = {
+						DevelopmentTeam = 3F6YBCJJJL;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B45C7F1A835F8B8A463580AF /* Build configuration list for PBXProject "StarBattle" */;
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+			);
+			mainGroup = E4FF55FC52284CE1CF1613CD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0F0EB4319527DEACCE4B6CEC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7BB0943F3BA96D280898AA91 /* StarBattle */,
+				29591238A2F553E5BFC6D9F5 /* StarBattleTests */,
+				438DCD248AD6BF9BA18E4A99 /* StarBattleUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		40C9EB3331019C6DED402C12 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DFC3D51CFDA763E2A862B9FC /* Assets.xcassets in Resources */,
+				B1BD573C21F602A9D756853E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8F673424E6A051C4B555D7BB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5790182D04BC8922E3735BCA /* PuzzleTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C55C9E8793060DE8464FA5DC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38EB2C4E866D77EB25056BDF /* GameUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DEB42216C15DD272A7ED8C5D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C0C30DAFC2E5100BFFE714B /* BoardView.swift in Sources */,
+				400A0D9F94F7E84FBF87BF68 /* GameSession.swift in Sources */,
+				DD746F50A9170CD6A01434E1 /* Hint.swift in Sources */,
+				4212CCCB46D702EC12379A29 /* Puzzle.swift in Sources */,
+				3DC18C554D5ED805EA3274DB /* PuzzleLibrary.swift in Sources */,
+				F35A6658727C6355EC949B68 /* StarBattleApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3D2C1FCEBB52985C95C870C1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7BB0943F3BA96D280898AA91 /* StarBattle */;
+			targetProxy = 7182C7BE098A3BB71ED2F733 /* PBXContainerItemProxy */;
+		};
+		70ECA7CD2CBE29F114C294A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7BB0943F3BA96D280898AA91 /* StarBattle */;
+			targetProxy = 63D35EE1904F540BCD127768 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1436CF1523E1D38648E1BFAC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1AA5100FB9E5E9C7B076EBF8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 3F6YBCJJJL;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Star Battle";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "LvE.StarBattle-Complete";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		317372B1217DBA58D3DF27C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "LvE.StarBattle-CompleteUITests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = StarBattle;
+			};
+			name = Release;
+		};
+		3F08FDAC14DD17D3A4B20FD6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "LvE.StarBattle-CompleteTests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StarBattle.app/StarBattle";
+			};
+			name = Release;
+		};
+		52D37DAA4755AD1BCBC6B1FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "LvE.StarBattle-CompleteTests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StarBattle.app/StarBattle";
+			};
+			name = Debug;
+		};
+		C9F9C2D47C92476513FB616A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DB9281771438B02B423F1C61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 3F6YBCJJJL;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Star Battle";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "LvE.StarBattle-Complete";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FA905CCF7666F62EAB805BD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "LvE.StarBattle-CompleteUITests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = StarBattle;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2966C957F7573F2C59B80A8B /* Build configuration list for PBXNativeTarget "StarBattle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB9281771438B02B423F1C61 /* Debug */,
+				1AA5100FB9E5E9C7B076EBF8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		92005F55E7073F4B58C461D9 /* Build configuration list for PBXNativeTarget "StarBattleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52D37DAA4755AD1BCBC6B1FC /* Debug */,
+				3F08FDAC14DD17D3A4B20FD6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B45C7F1A835F8B8A463580AF /* Build configuration list for PBXProject "StarBattle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1436CF1523E1D38648E1BFAC /* Debug */,
+				C9F9C2D47C92476513FB616A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF0058F8D792A076E827BBA7 /* Build configuration list for PBXNativeTarget "StarBattleUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA905CCF7666F62EAB805BD0 /* Debug */,
+				317372B1217DBA58D3DF27C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5CC0186AE31AD1DD7E964890 /* Project object */;
+}
